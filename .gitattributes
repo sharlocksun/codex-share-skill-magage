@@ -1,0 +1,6 @@
+*.exe binary
+*.dll binary
+*.pyd binary
+*.ico binary
+*.zip binary
+*.png binary
